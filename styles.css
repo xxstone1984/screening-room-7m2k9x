@@ -396,10 +396,12 @@ a { color: inherit; }
 .progress-track { height: 6px; margin-top: 14px; overflow: hidden; background: var(--paper-2); }
 .progress-track i { display: block; height: 100%; width: 0; background: var(--red); transition: width 400ms ease; }
 
-.official-box { padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--ink); color: var(--paper); }
+.official-box { margin: 0 0 38px; padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--ink); color: var(--paper); }
 .official-box h3 { margin: 0 0 6px; color: var(--gold-soft); font-size: 11px; letter-spacing: 0.14em; }
 .official-hint { margin: 0 0 6px; color: rgba(243, 237, 227, 0.52); font-size: 10px; line-height: 1.7; }
+.official-groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; align-items: start; margin-top: 12px; }
 .official-group { margin-top: 14px; }
+.official-groups .official-group { margin-top: 0; }
 .official-group-head { display: flex; align-items: baseline; gap: 8px; margin: 0; padding: 0 0 5px; border-bottom: 1px solid var(--line-dark); }
 .official-group-head strong { color: var(--gold-soft); font-family: var(--mono); font-size: 9px; font-weight: 500; letter-spacing: 0.14em; }
 .official-group-head span { color: rgba(243, 237, 227, 0.34); font-size: 9px; }
@@ -657,7 +659,8 @@ a { color: inherit; }
   .form-grid { grid-template-columns: 1fr; }
   .ticket-form { flex-direction: column; }
   .ticket-form button { min-height: 44px; }
-  .official-box { padding: 18px; }
+  .official-box { margin-bottom: 30px; padding: 18px; }
+  .official-groups { grid-template-columns: 1fr; gap: 4px; }
   .lineup-grid { grid-template-columns: 1fr; }
   .lineup-card { grid-template-columns: 48px minmax(0, 1fr) auto; }
   .lightbox-bar { bottom: 14px; gap: 8px; padding: 8px; }

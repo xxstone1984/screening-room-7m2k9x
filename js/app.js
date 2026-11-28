@@ -32,9 +32,9 @@ import {
   buildBackup,
   validateBackup,
   sanitizeFilename
-} from "./core.js?v=cd165b5a2726";
-import { SEED, OFFICIAL_SOURCES } from "./seed.js?v=cd165b5a2726";
-import { MEDIA } from "./media.js?v=cd165b5a2726";
+} from "./core.js?v=8e034b007dd1";
+import { SEED, OFFICIAL_SOURCES } from "./seed.js?v=8e034b007dd1";
+import { MEDIA } from "./media.js?v=8e034b007dd1";
 import {
   getAll,
   put,
@@ -45,7 +45,7 @@ import {
   downloadBlob,
   downloadJSON,
   downloadDataUrl
-} from "./storage.js?v=cd165b5a2726";
+} from "./storage.js?v=8e034b007dd1";
 
 const $ = (id) => document.getElementById(id);
 const TYPE_LABELS = {
@@ -469,6 +469,7 @@ function renderOfficialSources() {
         : "以下入口优先使用网页版；打不开时点「复制」到浏览器打开。"
     )
   );
+  const groupsWrap = el("div", "official-groups");
   const groups = [
     { id: "official", label: "官方更新", note: "本人与组合" },
     { id: "works", label: "作品资料", note: "平台主页与数据库" },
@@ -506,8 +507,9 @@ function renderOfficialSources() {
       row.append(link, button);
       section.append(row);
     }
-    box.append(section);
+    groupsWrap.append(section);
   }
+  box.append(groupsWrap);
 }
 
 function lineupThumb(kind, item) {
